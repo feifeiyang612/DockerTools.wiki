@@ -55,15 +55,19 @@ health:
 * a、拉取镜像，后跟镜像仓库名称，如果要指定某个版本，可以带上tag。
 
    `docker pull <repo>[:tag]`
+
 * b、列出所有镜像，能得到镜像的相关基本信息。
 
     ` docker images`
+
 * c、删除镜像。可以根据镜像ID，或者镜像仓库名称进行删除。
 
    `docker rmi <IMAGE ID>/<repo>`
+
 * d、镜像打标。可以将此操作与Git打标进行类比，相当于是release一个可用的镜像版本。
 
    `docker tag <repo> <new_repo>[:tag]`
+
 * e、镜像推送。同样是可以借鉴Git领域的push操作，将打包好的镜像推送给远程仓库（即为Docker Registry）。
 
    `docker push <new_repo>[:tag]`
