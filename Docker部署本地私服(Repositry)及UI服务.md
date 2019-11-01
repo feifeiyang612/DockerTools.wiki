@@ -66,8 +66,8 @@ health:
 
 * d、镜像打标。可以将此操作与Git打标进行类比，相当于是release一个可用的镜像版本。
 
-   `docker tag <repo> <new_repo>[:tag]`
+   `docker tag <repo> 172.21.32.102:5000/<repo>[:tag]`
 
 * e、镜像推送。同样是可以借鉴Git领域的push操作，将打包好的镜像推送给远程仓库（即为Docker Registry）。
 
-   `docker push <new_repo>[:tag]`
+   `docker push 172.21.32.102:5000/<repo>[:tag]`
