@@ -1,4 +1,4 @@
-``
+```
 docker service create \
 --name portainer \
 --publish 9000:9000 \
@@ -9,4 +9,4 @@ docker service create \
 --label com.docker.stack.namespace=swarm \
 portainer/portainer  \
 -H unix:///var/run/docker.sock
-``
+```
