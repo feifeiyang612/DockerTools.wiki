@@ -9,4 +9,5 @@ docker service create \
 --label com.docker.stack.namespace=swarm \
 portainer/portainer  \
 -H unix:///var/run/docker.sock
+
 ````
