@@ -1,0 +1,10 @@
+docker service create \
+--name portainer \
+--publish 9000:9000 \
+--replicas=1 \
+--constraint 'node.role == manager' \
+--mount type=bind,src=//var/run/docker.sock,dst=/var/run/docker.sock \
+--container-label com.docker.stack.namespace=swarm \
+--label com.docker.stack.namespace=swarm \
+portainer/portainer  \
+-H unix:///var/run/docker.sock
